@@ -1,3 +1,11 @@
+# Client cert artifacts (outside certs/ dir, not encrypted by git-crypt)
+client.key
+client.csr
+client.crt
+*.p12
+*.pem
+salesforce*.jks
+
 # Logs
 logs
 *.log
